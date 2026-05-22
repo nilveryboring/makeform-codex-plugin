@@ -1,0 +1,20 @@
+{
+  "name": "makeform",
+  "interface": {
+    "displayName": "Makeform"
+  },
+  "plugins": [
+    {
+      "name": "makeform",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makeform"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

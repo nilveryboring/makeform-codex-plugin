@@ -1,0 +1,44 @@
+{
+  "name": "makeform",
+  "version": "0.1.0",
+  "description": "Use Makeform from Codex through the Makeform MCP server.",
+  "author": {
+    "name": "Makeform",
+    "email": "support@makeform.ai",
+    "url": "https://www.makeform.ai"
+  },
+  "homepage": "https://mcp.makeform.ai",
+  "repository": "https://github.com/nilveryboring/makeform-codex-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "forms",
+    "mcp",
+    "analytics",
+    "submissions"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Makeform",
+    "shortDescription": "Create, inspect, edit, publish, and analyze Makeform forms from Codex.",
+    "longDescription": "Connects Codex to Makeform through mcp.makeform.ai. Codex can inspect workspaces, list and fetch forms, create draft forms, propose and apply safe form edits, publish forms through Makeform validation, and review submissions or analytics with API-key scoped access.",
+    "developerName": "Makeform",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Analytics"
+    ],
+    "websiteURL": "https://www.makeform.ai",
+    "privacyPolicyURL": "https://www.makeform.ai/privacy-policy",
+    "termsOfServiceURL": "https://www.makeform.ai/tos",
+    "defaultPrompt": [
+      "List my Makeform forms and summarize their status.",
+      "Create a draft lead form in Makeform.",
+      "Show analytics for my latest Makeform form."
+    ],
+    "brandColor": "#111827",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
